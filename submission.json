@@ -1,0 +1,6 @@
+{
+  "prompt": "A hyper-realistic, wide-angle cinematic photograph of a stone mason building a wall against a jagged, irregular natural rock face. The mason is using expensive, rectangular marble bricks. Instead of building a straight, functional wall, he has meticulously hand-chiseled each marble brick to perfectly match every random crack, tiny protrusion, and jagged mossy crevice of the wild rock face. The resulting wall is a chaotic, zig-zagging mess that mirrors the 'noise' of the mountain perfectly. The mason is shown intensely focused, using a tiny needle-file on a massive block. Soft natural light, dusty atmosphere, 8k resolution, photorealistic texture --no text, no diagrams, no graphs, no overlays.",
+  "model": "Flux Pro 1.1",
+  "concept": "Overfitting",
+  "metaphor": "A mason carves straight bricks to match every random crack in a rock. By fitting the 'noise' of the jagged surface perfectly, the wall loses its 'signal' as a structure."
+}
